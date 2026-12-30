@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ekikarana.sanchaya.net/sitemap.xml
